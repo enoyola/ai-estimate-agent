@@ -1,0 +1,103 @@
+{
+  "estimates": [
+    {
+      "cloud_provider": "Azure",
+      "resource": "Virtual Machine Windows",
+      "time_hours": 0.5,
+      "complexity": "Easy",
+      "notes": "The time can vary if the VM is Linux or Windows"
+    },
+    {
+      "cloud_provider": "Azure",
+      "resource": "Virtual Machine Linux",
+      "time_hours": 1.5,
+      "complexity": "Easy",
+      "notes": "The time can vary if the VM Linux may required to configure file systems"
+    },
+    {
+      "cloud_provider": "AWS",
+      "resource": "S3 Bucket",
+      "time_hours": 0.25,
+      "complexity": "Easy",
+      "notes": "Time increases with complex bucket policies and lifecycle rules"
+    },
+    {
+      "cloud_provider": "GCP",
+      "resource": "Kubernetes Cluster",
+      "time_hours": 2.0,
+      "complexity": "Hard",
+      "notes": "Complexity depends on node configuration and networking setup"
+    },
+    {
+      "cloud_provider": "Azure",
+      "resource": "SQL Database",
+      "time_hours": 1.0,
+      "complexity": "Medium",
+      "notes": "May require additional time for firewall rules and geo-replication"
+    },
+    {
+      "cloud_provider": "AWS",
+      "resource": "Lambda Function",
+      "time_hours": 0.75,
+      "complexity": "Medium",
+      "notes": "Time varies based on triggers, layers, and VPC configuration"
+    },
+    {
+      "cloud_provider": "Azure ",
+      "resource": "Virtual Network",
+      "time_hours": 1.5,
+      "complexity": "Easy",
+      "notes": "Setup of all network components such as Virtual Network, Subnets, Network Security Group"
+    },
+    {
+      "cloud_provider": "Azure",
+      "resource": "Bastion",
+      "time_hours": 0.5,
+      "complexity": "Easy",
+      "notes": "Time to create and setup the Azure Bastion, time can be less"
+    },
+    {
+      "cloud_provider": "Azure",
+      "resource": "VPN Gateway",
+      "time_hours": 1.0,
+      "complexity": "Easy",
+      "notes": "The creation time can take 1 hour but the setup to connect it with the client network on premise can take up to 3 hours or more"
+    },
+    {
+      "cloud_provider": "Azure",
+      "resource": "Application Gateway",
+      "time_hours": 3.0,
+      "complexity": "Easy",
+      "notes": "The creation and the setup can take till 3 hours, it depence of how much configuration it's need it, like rules creation, etc"
+    },
+    {
+      "cloud_provider": "Azure",
+      "resource": "Recovery Service Vault",
+      "time_hours": 1.0,
+      "complexity": "Easy",
+      "notes": "If it is for enable the backup of the Virtual Machines then can take 1 hour"
+    },
+    {
+      "cloud_provider": "Azure",
+      "resource": "Azure Site Recovery",
+      "time_hours": 1.0,
+      "complexity": "Easy",
+      "notes": "If it is for enable the replication between regions of the Virtual Machines then can take 1 hour"
+    },
+    {
+      "cloud_provider": "Azure",
+      "resource": "Azure Site Recovery",
+      "time_hours": 3.0,
+      "complexity": "Easy",
+      "notes": "If it is for enable the replication from on premise, then only the setup of the replication appliance can take 3 hours, for the replication of the VMs there is no estimate time because it can vary and it depence of the size of the disks, bandwith, and other factors"
+    },
+    {
+      "cloud_provider": "Azure",
+      "resource": "Azure Migrate",
+      "time_hours": 3.0,
+      "complexity": "Easy",
+      "notes": "If it is for enable the replication from on premise, then only the setup of the replication appliance can take 3 hours, for the migration of the VMs there is no estimate time because it can vary and it depence of the size of the disks, bandwith, and other factors, and test that the client wants to try"
+    }
+  ],
+  "knowledge_base_text": "Resource: Virtual Machine Windows\nCloud Provider: Azure\nImplementation Time: 0.5 hours\nComplexity: Easy\nNotes: The time can vary if the VM is Linux or Windows\n---\n\nResource: Virtual Machine Linux\nCloud Provider: Azure\nImplementation Time: 1.5 hours\nComplexity: Easy\nNotes: The time can vary if the VM Linux may required to configure file systems\n---\n\nResource: S3 Bucket\nCloud Provider: AWS\nImplementation Time: 0.25 hours\nComplexity: Easy\nNotes: Time increases with complex bucket policies and lifecycle rules\n---\n\nResource: Kubernetes Cluster\nCloud Provider: GCP\nImplementation Time: 2.0 hours\nComplexity: Hard\nNotes: Complexity depends on node configuration and networking setup\n---\n\nResource: SQL Database\nCloud Provider: Azure\nImplementation Time: 1.0 hours\nComplexity: Medium\nNotes: May require additional time for firewall rules and geo-replication\n---\n\nResource: Lambda Function\nCloud Provider: AWS\nImplementation Time: 0.75 hours\nComplexity: Medium\nNotes: Time varies based on triggers, layers, and VPC configuration\n---\n\nResource: Virtual Network\nCloud Provider: Azure \nImplementation Time: 1.5 hours\nComplexity: Easy\nNotes: Setup of all network components such as Virtual Network, Subnets, Network Security Group\n---\n\nResource: Bastion\nCloud Provider: Azure\nImplementation Time: 0.5 hours\nComplexity: Easy\nNotes: Time to create and setup the Azure Bastion, time can be less\n---\n\nResource: VPN Gateway\nCloud Provider: Azure\nImplementation Time: 1.0 hours\nComplexity: Easy\nNotes: The creation time can take 1 hour but the setup to connect it with the client network on premise can take up to 3 hours or more\n---\n\nResource: Application Gateway\nCloud Provider: Azure\nImplementation Time: 3.0 hours\nComplexity: Easy\nNotes: The creation and the setup can take till 3 hours, it depence of how much configuration it's need it, like rules creation, etc\n---\n\nResource: Recovery Service Vault\nCloud Provider: Azure\nImplementation Time: 1.0 hours\nComplexity: Easy\nNotes: If it is for enable the backup of the Virtual Machines then can take 1 hour\n---\n\nResource: Azure Site Recovery\nCloud Provider: Azure\nImplementation Time: 1.0 hours\nComplexity: Easy\nNotes: If it is for enable the replication between regions of the Virtual Machines then can take 1 hour\n---\n\nResource: Azure Site Recovery\nCloud Provider: Azure\nImplementation Time: 3.0 hours\nComplexity: Easy\nNotes: If it is for enable the replication from on premise, then only the setup of the replication appliance can take 3 hours, for the replication of the VMs there is no estimate time because it can vary and it depence of the size of the disks, bandwith, and other factors\n---\n\nResource: Azure Migrate\nCloud Provider: Azure\nImplementation Time: 3.0 hours\nComplexity: Easy\nNotes: If it is for enable the replication from on premise, then only the setup of the replication appliance can take 3 hours, for the migration of the VMs there is no estimate time because it can vary and it depence of the size of the disks, bandwith, and other factors, and test that the client wants to try\n---"
+}
