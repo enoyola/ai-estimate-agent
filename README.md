@@ -1,6 +1,6 @@
 # 🚀 Implementation Estimates AI Agent
 
-An AI-powered web application that provides instant cloud resource deployment time estimates using AWS Bedrock (Claude) and a custom knowledge base.
+An AI-powered web application that provides instant cloud resource deployment time estimates using AWS Bedrock (Claude) and a custom knowledge base using RAG (Retrieval-Augmented Generation).
 
 ## What Does This Project Do?
 
